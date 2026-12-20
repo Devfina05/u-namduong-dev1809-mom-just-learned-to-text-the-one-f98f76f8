@@ -10,6 +10,7 @@ an answer anyway.
 
 import os
 
+# 111 characters: under the 120 cap, over the top on purpose.
 LINE = (
     "HI THIS IS MOM. I LEARNED TO TEXT SO NOW I CAN IGNORE YOUR "
     "CALLS IN WRITING. WHY ARENT YOU ANSWERING?? LOVE MOM"
